@@ -798,5 +798,77 @@
     "source": "MIT Technology Review",
     "audience": "audience_2",
     "timestamp": "2026-12-10T13:10:00"
+  },
+  {
+    "title": "Google gives music its own Nano Banana",
+    "summary": "PLUS: Turn a client email into a quote calculator with AI",
+    "link": "https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-16T11:00:00"
+  },
+  {
+    "title": "Elon Musk’s next frontier: your phone",
+    "summary": "PLUS: Apple Watch has AI setback",
+    "link": "https://www.therundown.ai/articles/elon-musk-next-frontier-your-phone",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-15T15:30:00"
+  },
+  {
+    "title": "How to Get AI Agents to Complete Your Marketing To-Do List for You",
+    "summary": "AI agents are shifting the way we work in a big way: Instead of going to AI to get things done, you can let AI come do the work.",
+    "link": "https://www.marketingaiinstitute.com/blog/ai-agents-marketing-automation",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-16T14:30:00"
+  },
+  {
+    "title": "Stop Creating Content AI Can Make on Its Own",
+    "summary": "Marketers have adopted AI, but most have not adapted to it, says Mike Kaput, chief content officer at SmarterX and Marketing AI Institute.",
+    "link": "https://www.marketingaiinstitute.com/blog/ai-native-content-team-maicon-2026",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-16T14:30:00"
+  },
+  {
+    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
+    "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-16T14:10:00"
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-16T14:00:00"
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-16T13:30:00"
+  },
+  {
+    "title": "Making data security an advantage in the AI era",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-16T13:00:00"
+  },
+  {
+    "title": "Introducing AI @ Work",
+    "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+    "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-16T10:00:00"
   }
 ]
