@@ -1,0 +1,802 @@
+[
+  {
+    "title": "TikTok's endless scroll costs $2B",
+    "summary": "PLUS: A magic mushroom pill awaits its FDA verdict",
+    "link": "https://www.therundown.ai/articles/tiktok-endless-scroll-costs-2b",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-18T15:30:00"
+  },
+  {
+    "title": "Claude digs up biology’s hidden secrets",
+    "summary": "PLUS: Get better AI drafts with five questions",
+    "link": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-18T10:00:00"
+  },
+  {
+    "title": "The $20.6B startup giving robots a brain",
+    "summary": "PLUS: Amazon debuts a new humanoid",
+    "link": "https://www.therundown.ai/articles/new-post-78cbba98e1a3148f",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-17T15:30:00"
+  },
+  {
+    "title": "Four states sue AI labs over safety risks",
+    "summary": "PLUS: Get ChatGPT to write emails that sound like you",
+    "link": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-17T11:00:00"
+  },
+  {
+    "title": "Google gives music its own Nano Banana",
+    "summary": "PLUS: Turn a client email into a quote calculator with AI",
+    "link": "https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-16T11:00:00"
+  },
+  {
+    "title": "Elon Musk’s next frontier: your phone",
+    "summary": "PLUS: Apple Watch has AI setback",
+    "link": "https://www.therundown.ai/articles/elon-musk-next-frontier-your-phone",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-15T15:30:00"
+  },
+  {
+    "title": "OpenAI's Skydive runs your computer by voice",
+    "summary": "PLUS: Turn job notes into invoices with AI",
+    "link": "https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-15T10:00:00"
+  },
+  {
+    "title": "Europe’s AI prodigy buys an army of hands",
+    "summary": "PLUS: A shapeshifting delivery bot is here",
+    "link": "https://www.therundown.ai/articles/europe-ai-prodigy-buys-an-army-of-hands",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-14T15:30:00"
+  },
+  {
+    "title": "OpenAI wins back the crowd",
+    "summary": "PLUS: Answer emails with AI that knows your business",
+    "link": "https://www.therundown.ai/articles/openai-wins-back-the-crowd",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-14T10:00:00"
+  },
+  {
+    "title": "Nvidia cuts Huang’s salary to $1",
+    "summary": "PLUS: Google's smart glasses are here",
+    "link": "https://www.therundown.ai/articles/nvidia-cuts-huang-salary-to-1",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-11T15:30:00"
+  },
+  {
+    "title": "Anthropic's Dario Amodei is TIME's Person of the Year",
+    "summary": "PLUS: Research a topic and turn it into a deck with AI",
+    "link": "https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-11T11:00:00"
+  },
+  {
+    "title": "Apple targets 2027 for home robot",
+    "summary": "PLUS: Amazon tests stair-climbing delivery bots",
+    "link": "https://www.therundown.ai/articles/apple-targets-2027-for-home-robot",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-10T15:30:00"
+  },
+  {
+    "title": "OpenAI tries to settle the AI water debate",
+    "summary": "PLUS: Talk to AI instead of typing",
+    "link": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-10T11:00:00"
+  },
+  {
+    "title": "Google’s new Banana brings editing to the forefront",
+    "summary": "PLUS: Get organized for tax time with AI",
+    "link": "https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-09T11:00:00"
+  },
+  {
+    "title": "OpenAI, Nvidia back Bezos’s wild space dream",
+    "summary": "PLUS: Lilly outdoes itself on obesity",
+    "link": "https://www.therundown.ai/articles/openai-nvidia-back-bezos-wild-space-dream",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-08T15:30:00"
+  },
+  {
+    "title": "Real-time AI avatar has a Shaq-sized moment",
+    "summary": "PLUS: Go from photo to flowchart with AI",
+    "link": "https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-08T11:00:00"
+  },
+  {
+    "title": "Beijing wants an off switch for robot emotions",
+    "summary": "PLUS: Things are getting messy at Foundation",
+    "link": "https://www.therundown.ai/articles/beijing-wants-an-off-switch-for-robot-emotions",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-07T15:30:00"
+  },
+  {
+    "title": "The NSA's quiet brake on frontier AI",
+    "summary": "PLUS: Find out which Copilot you have at work",
+    "link": "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-07T11:00:00"
+  },
+  {
+    "title": "Banks have a dirty little data-sharing secret",
+    "summary": "PLUS: Meta to launch an IRL app",
+    "link": "https://www.therundown.ai/articles/banks-have-a-dirty-little-data-sharing-secret",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-04T15:30:00"
+  },
+  {
+    "title": "AI discoveries trigger Big Tech’s encryption alarm",
+    "summary": "PLUS: Turn survey comments into a chart with AI",
+    "link": "https://www.therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-04T10:00:00"
+  },
+  {
+    "title": "China clamps down on advanced robot exports",
+    "summary": "PLUS: Meet Rhosie, a new kind of home bot",
+    "link": "https://www.therundown.ai/articles/china-clamps-down-on-advanced-robot-exports",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-03T15:30:00"
+  },
+  {
+    "title": "Bernie Sanders declares AI a 'national emergency'",
+    "summary": "PLUS: Build a hiring kit with AI",
+    "link": "https://www.therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-03T10:00:00"
+  },
+  {
+    "title": "Amazon, the open-weight AI lab",
+    "summary": "PLUS: Get feedback on difficult emails with AI",
+    "link": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-02T10:00:00"
+  },
+  {
+    "title": "SpaceX and Tesla near $4T merger",
+    "summary": "PLUS: Smart contact lenses may be your next wearable",
+    "link": "https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-01T15:30:00"
+  },
+  {
+    "title": "The AI slowdown, round 2",
+    "summary": "PLUS: Talk to your AI with ChatGPT’s updated voices",
+    "link": "https://www.therundown.ai/articles/the-ai-slowdown-round-2",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-12-01T11:00:00"
+  },
+  {
+    "title": "This robot is wired to living human brain cells",
+    "summary": "PLUS: How good are today’s models at controlling robots?",
+    "link": "https://www.therundown.ai/articles/this-robot-is-wired-to-living-human-brain-cells",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-30T15:30:00"
+  },
+  {
+    "title": "Encryption may be AI's next math target",
+    "summary": "PLUS: Let Claude check and fix your code before it ships",
+    "link": "https://www.therundown.ai/articles/encryption-may-be-ai-next-math-target",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-30T11:00:00"
+  },
+  {
+    "title": "Neuralink's brain chip enters the big leagues",
+    "summary": "PLUS: Amazon workers launch Black Friday strikes",
+    "link": "https://www.therundown.ai/articles/neuralink-brain-chip-enters-the-big-leagues",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-27T15:30:00"
+  },
+  {
+    "title": "AI takes a swing at physics' biggest puzzle",
+    "summary": "PLUS: Give jobs to Nod, the personal agent from n8n",
+    "link": "https://www.therundown.ai/articles/ai-takes-a-swing-at-physics-biggest-puzzle",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-27T11:00:00"
+  },
+  {
+    "title": "Your future housekeeper might be an XPeng",
+    "summary": "PLUS: Amazon drone crashes trigger FAA scrutiny",
+    "link": "https://www.therundown.ai/articles/your-future-housekeeper-might-be-an-xpeng",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-26T15:30:00"
+  },
+  {
+    "title": "Your AI cheat sheet for Thanksgiving dinner",
+    "summary": "PLUS: Use Gemini Tasks to hunt for Black Friday prices",
+    "link": "https://www.therundown.ai/articles/your-ai-cheat-sheet-for-thanksgiving-dinner",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-26T11:00:00"
+  },
+  {
+    "title": "Three xAI founders want AI to predict the future",
+    "summary": "PLUS: How to put Microsoft Copilot to work",
+    "link": "https://www.therundown.ai/articles/three-xai-founders-want-ai-to-predict-the-future",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-25T11:00:00"
+  },
+  {
+    "title": "Cybersecurity gets a $44B merger",
+    "summary": "PLUS: Nothing to launch its AI mystery product",
+    "link": "https://www.therundown.ai/articles/cybersecurity-gets-a-44b-merger",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-24T15:30:00"
+  },
+  {
+    "title": "Jensen Huang returns to Nvidia",
+    "summary": "PLUS: Go beyond the browser with the Claude desktop app",
+    "link": "https://www.therundown.ai/articles/jensen-huang-returns-to-nvidia",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-24T11:00:00"
+  },
+  {
+    "title": "Nvidia’s robot king returns",
+    "summary": "PLUS: China's newest humanoid hits $1.6B",
+    "link": "https://www.therundown.ai/articles/nvidia-robot-king-returns",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-23T15:30:00"
+  },
+  {
+    "title": "Claude helps solve math's biggest open problem",
+    "summary": "PLUS: Test Gemini 4 Neon on finding billing errors",
+    "link": "https://www.therundown.ai/articles/claude-helps-solve-math-s-biggest-open-problem",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-23T11:00:00"
+  },
+  {
+    "title": "GTA 6 rakes in $2.4B overnight",
+    "summary": "PLUS: Google’s space data centers find a ride",
+    "link": "https://www.therundown.ai/articles/gta-6-rakes-in-2-4b-overnight",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-20T15:30:00"
+  },
+  {
+    "title": "Anthropic pulls off the biggest IPO ever",
+    "summary": "PLUS: Use AI to find a job and prepare to get hired",
+    "link": "https://www.therundown.ai/articles/anthropic-pulls-off-the-biggest-ipo-ever",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-20T10:00:00"
+  },
+  {
+    "title": "Waymo shuts down freeway rides everywhere",
+    "summary": "PLUS: Atlas gets a new gig at a chip factory",
+    "link": "https://www.therundown.ai/articles/waymo-shuts-down-freeway-rides-everywhere",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-19T15:30:00"
+  },
+  {
+    "title": "Google’s shipping spree continues with Neon",
+    "summary": "PLUS: Use AI to rework your LinkedIn profile",
+    "link": "https://www.therundown.ai/articles/google-shipping-spree-continues-with-neon",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-19T10:00:00"
+  },
+  {
+    "title": "OpenAI’s newest release lands to rough reviews",
+    "summary": "PLUS: Turn a spreadsheet into a data story with AI",
+    "link": "https://www.therundown.ai/articles/openai-newest-release-lands-to-rough-reviews",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-18T11:00:00"
+  },
+  {
+    "title": "The U.S. has an outage problem",
+    "summary": "PLUS: Instagram’s inbox gets its own app",
+    "link": "https://www.therundown.ai/articles/the-us-has-an-outage-problem",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-17T15:30:00"
+  },
+  {
+    "title": "California takes OpenAI to court",
+    "summary": "PLUS: Make your AI usage go further with these tips",
+    "link": "https://www.therundown.ai/articles/california-takes-openai-to-court",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-17T11:00:00"
+  },
+  {
+    "title": "Tesla's Cybercab can now be yours, sort of",
+    "summary": "PLUS: Robot dogs now walk actual dogs",
+    "link": "https://www.therundown.ai/articles/tesla-cybercab-can-now-be-yours-sort-of",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-16T15:30:00"
+  },
+  {
+    "title": "Jensen Huang weighs a comeback at Nvidia",
+    "summary": "PLUS: Turn a messy plan into a shared board",
+    "link": "https://www.therundown.ai/articles/jensen-huang-weighs-a-comeback-at-nvidia",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-16T10:00:00"
+  },
+  {
+    "title": "Microsoft’s Outlook outage hits day two",
+    "summary": "PLUS: Jensen Huang's fortune drops by $10B",
+    "link": "https://www.therundown.ai/articles/microsoft-s-outlook-outage-hits-day-two",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-13T15:30:13"
+  },
+  {
+    "title": "Nvidia enters life without Jensen Huang",
+    "summary": "PLUS: Build a shared tracker in Claude Sheets",
+    "link": "https://www.therundown.ai/articles/nvidia-enters-life-without-jensen-huang",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-13T10:00:00"
+  },
+  {
+    "title": "Amazon turns Ring cameras into robots",
+    "summary": "PLUS: SoftBank backs $8.5B German humanoid",
+    "link": "https://www.therundown.ai/articles/amazon-turns-ring-cameras-into-robots",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-12T15:30:00"
+  },
+  {
+    "title": "AI’s biggest CEO may be on his way out",
+    "summary": "PLUS: How to claim and set up your business on ChatGPT",
+    "link": "https://www.therundown.ai/articles/ai-s-biggest-ceo-may-be-on-his-way-out",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-12T10:00:00"
+  },
+  {
+    "title": "OpenAI invites brands to set up shop in ChatGPT",
+    "summary": "PLUS: Put your open Chrome tabs to work with AI",
+    "link": "https://www.therundown.ai/articles/openai-invites-brands-to-set-up-shop-in-chatgpt",
+    "source": "The Rundown AI",
+    "audience": "audience_1",
+    "timestamp": "2026-11-11T10:00:00"
+  },
+  {
+    "title": "The 5 Best Free AI Courses to Level Up Your Career",
+    "summary": "Artificial intelligence is changing how knowledge workers do their jobs, and the pace isn't slowing down. The good news is you don't need a technical background, a data science degree, or a big budget to learn and keep up.",
+    "link": "https://www.marketingaiinstitute.com/blog/5-best-free-ai-courses",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-22T14:30:00"
+  },
+  {
+    "title": "Tell AI to Write Code Instead of Doing Math. It’s More Reliable",
+    "summary": "Ask a chatbot to crunch numbers in a spreadsheet, and you might get wrong answers. That’s because AI is a prediction model, not a mathematician.",
+    "link": "https://www.marketingaiinstitute.com/blog/use-code-not-math-with-ai-maicon-2026",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-21T14:30:00"
+  },
+  {
+    "title": "The Best AI Podcasts of 2026",
+    "summary": "It’s been a fast-paced year in AI, and podcasts helped everyone keep up. We know here at SmarterX, producing our weekly podcast, The Artificial Intelligence Show, forces us to stay on top of the latest AI news. We use lots of great sources, including other podcasts, to do that.",
+    "link": "https://www.marketingaiinstitute.com/blog/best-ai-podcasts-of-2026",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-17T14:30:00"
+  },
+  {
+    "title": "How to Get AI Agents to Complete Your Marketing To-Do List for You",
+    "summary": "AI agents are shifting the way we work in a big way: Instead of going to AI to get things done, you can let AI come do the work.",
+    "link": "https://www.marketingaiinstitute.com/blog/ai-agents-marketing-automation",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-16T14:30:00"
+  },
+  {
+    "title": "Stop Creating Content AI Can Make on Its Own",
+    "summary": "Marketers have adopted AI, but most have not adapted to it, says Mike Kaput, chief content officer at SmarterX and Marketing AI Institute.",
+    "link": "https://www.marketingaiinstitute.com/blog/ai-native-content-team-maicon-2026",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-16T14:30:00"
+  },
+  {
+    "title": "Lessons From Google Cloud Marketing",
+    "summary": "Personal computers took more than 20 years to reach mass adoption. The internet took about a decade. AI reached the masses in under four years, living inside the devices we already use.",
+    "link": "https://www.marketingaiinstitute.com/blog/lessons-from-google-cloud-marketing-maicon-2026",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-14T14:30:01"
+  },
+  {
+    "title": "What Marketers Should Know About HubSpot’s Refounding and Its Broader Implications",
+    "summary": "A major shift is underway in the marketing technology stack. HubSpot co-founder Brian Halligan has returned to the company as CEO, replacing Yamini Rangan, who had led the company since 2021. Halligan says he and co-founder Dharmesh Shah are “refounding” HubSpot for the AI era.",
+    "link": "https://www.marketingaiinstitute.com/blog/hubspot-refounding",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-09T14:30:01"
+  },
+  {
+    "title": "How to Turn 100,000 Data Points Into a Report in One Day",
+    "summary": "SmarterX’s 2026 State of AI for Business report draws on a survey of more than 2,100 professionals with over 100,000 data points. A first draft used to take weeks. This year, Taylor Radey, Director of Research at SmarterX, produced one in a day.",
+    "link": "https://www.marketingaiinstitute.com/blog/using-ai-to-help-with-research-reports",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-08T14:00:03"
+  },
+  {
+    "title": "Are You Prepared for AI That’s Better than You at Most Tasks?",
+    "summary": "Compared to 2017 standards, artificial general intelligence (AGI) has arrived, says Kevin Roose, now a contributing writer for The Atlantic. And the time to prepare is now.",
+    "link": "https://www.marketingaiinstitute.com/blog/roose-agi-maicon-2026",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-03T14:30:00"
+  },
+  {
+    "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
+    "summary": "OpenAI has built what it calls its “Performance Factory”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:",
+    "link": "https://www.marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
+    "source": "Marketing AI Institute",
+    "audience": "audience_1",
+    "timestamp": "2026-12-02T14:30:01"
+  },
+  {
+    "title": "Cannibalization",
+    "summary": "In today's episode of Whiteboard Friday, Moz SEO expert Tom Capper walks you through cannibalization: what it is, how to identify it, and how to fix it.",
+    "link": "https://feedpress.me/link/9375/14757949/cannibalization",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-17T07:00:00"
+  },
+  {
+    "title": "Tackling 8,000 Title Tag Rewrites: A Case Study",
+    "summary": "Let's take an in-depth look at Moz.com title tags that were re-written by Google, including three case studies where we managed to fix bad rewrites.",
+    "link": "https://feedpress.me/link/9375/14753388/title-tag-rewrite-case-study",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-16T07:00:00"
+  },
+  {
+    "title": "How Our Website Conversion Strategy Increased Business Inquiries by 37%",
+    "summary": "See how, through several little tweaks to their conversion strategy, the team at Chromatix attracted a higher tier of customers, more inquiries, plus over $780,000 worth of new sales opportunities.",
+    "link": "https://feedpress.me/link/9375/14751225/website-conversion-case-study",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-15T07:00:00"
+  },
+  {
+    "title": "How to Add Products to Your Google My Business Listing, Illustrated",
+    "summary": "Miriam helps you get started in Google My Business Products with this illustrated tutorial, walking you through how to add your most important products and services.",
+    "link": "https://feedpress.me/link/9375/14746944/add-products-to-gmb-listing",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-13T07:00:00"
+  },
+  {
+    "title": "The Three Bosses of SEO",
+    "summary": "In SEO, there are three main “bosses” with different needs: your business, your searchers, and your search engines. How do you answer to all of them?",
+    "link": "https://feedpress.me/link/9375/14742542/three-seo-bosses",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-10T07:00:00"
+  },
+  {
+    "title": "Winning the Page Speed Race: How to Turn Your Clunker of a Website Into a Race Car",
+    "summary": "Winning the page speed race requires the same things as winning a car race: making sure that your vehicle is as lightweight as possible, as powerful as possible, and that you navigate the racetrack as efficiently as possible.",
+    "link": "https://feedpress.me/link/9375/14737629/winning-page-speed",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-08T07:00:00"
+  },
+  {
+    "title": "Responsive Search Ads: 5 Best Practices for Google Ads PPC Search Campaigns",
+    "summary": "These tips will help you optimize your responsive search ads in your Google Ads search campaigns, and increase clicks and conversions.",
+    "link": "https://feedpress.me/link/9375/14735616/5-google-ads-ppc-best-practices",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-07T07:00:00"
+  },
+  {
+    "title": "How to Calculate Your SEO ROI Using Google Analytics",
+    "summary": "Measuring ROI for your SEO efforts involves two factors: KPIs and the cost of your current SEO campaigns. With GA, you can pinpoint where your audience is coming from, set goals to stay on track, and incorporate the most attractive keywords to rank better in search engines.",
+    "link": "https://feedpress.me/link/9375/14733670/calculate-seo-roi-with-google-analytics",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-06T07:00:00"
+  },
+  {
+    "title": "How to Use STAT to Find SEO Opportunities at Scale",
+    "summary": "Today, Cyrus explains how powerful STAT can be when you’re trying to discover SEO opportunities on a massive scale.",
+    "link": "https://feedpress.me/link/9375/14729254/find-seo-opportunities-with-stat",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-03T07:00:00"
+  },
+  {
+    "title": "The Guide to Targeted-Impact Link Building",
+    "summary": "Links drive rankings — that’s one thing that SEOs and marketers can agree on. But which rankings, and for which pages on your website? Use this guide to build links that impact rankings for specific pages on your website.",
+    "link": "https://feedpress.me/link/9375/14723651/targeted-impact-link-building-guide",
+    "source": "Moz Blog",
+    "audience": "audience_1",
+    "timestamp": "2021-09-01T07:00:00"
+  },
+  {
+    "title": "Agent Desk, Paths report, and more (November-December 2026)",
+    "summary": "We’ve got 6 updates this month, from Agent Desk, our new AI marketing agent workspace, to keyword lists landing in Site Explorer. Let’s dive in. Agent Desk is now in beta Agent Desk is the new workspace for AI-powered marketing work inside…",
+    "link": "https://ahrefs.com/blog/new-features-november-december-2026/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-22T16:09:52"
+  },
+  {
+    "title": "Sentiment report, massive crawls support, and more (October 2026)",
+    "summary": "We’ve got 8 updates this month, from a new Sentiment report in Brand Radar to massive crawl infrastructure improvements in Site Audit. Let’s dive in. Traffic Explorer Site Explorer’s Overview now includes an All-channel traffic (Traffic Explorer) widget powered by clickstream…",
+    "link": "https://ahrefs.com/blog/new-features-october-2026/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-22T16:08:59"
+  },
+  {
+    "title": "AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)",
+    "summary": "When we asked that exact question in five AI assistants, logged out from the US, all five named Sony first. After Sony, the lists split. ChatGPT and AI Overviews each named six brands, while Gemini named 11. Only Gemini mentioned Meze…",
+    "link": "https://ahrefs.com/blog/ai-shopping/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-22T12:40:08"
+  },
+  {
+    "title": "7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)",
+    "summary": "Now you can go beyond organic search, and estimate almost any website’s performance across other crucial online channels: AI, social, paid ads, display, email, newsletters, referrals, and direct. Find your competitor’s hottest social content, track down the niche communities earning…",
+    "link": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-17T12:05:06"
+  },
+  {
+    "title": "Everything Old in SEO Is New Again",
+    "summary": "Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept referencing. That’s the academic predecessor to backlinks and brand mentions. None of…",
+    "link": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-10T11:02:55"
+  },
+  {
+    "title": "How to Get Cited by ChatGPT (Based on Our Data)",
+    "summary": "But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: how often you’re cited, and…",
+    "link": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-08T19:30:55"
+  },
+  {
+    "title": "Ahrefs Brand Radar: The AI Visibility Tool Built For The Future of Search",
+    "summary": "We didn’t want to build another tool like that. So we flipped the order. We collected prompts anchored in real search first, ran them through the AI platforms, and stored every answer. Look up any brand, and the results are there…",
+    "link": "https://ahrefs.com/blog/brand-radar/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-08T19:26:44"
+  },
+  {
+    "title": "Introducing: Ahrefs’ 600M+ AI Prompt Visibility Index",
+    "summary": "Meet Ahrefs’ AI Visibility Index: the largest AI prompt database on the market, with 600M+ real prompts and the AI answers to every one of them. Type in any brand, and you’ll instantly see its AI visibility in seconds. The AI…",
+    "link": "https://ahrefs.com/blog/ai-prompt-index/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-12-08T17:25:16"
+  },
+  {
+    "title": "AI Overviews Cut CTR by −24.4% in France (3 Month Update)",
+    "summary": "In our first study (August 2026), the sites most exposed to AI Overviews had lost 23.1% of their click-through rate (CTR) in 9 days. As the share of AI Overviews kept growing in France, and their impact with it, it was…",
+    "link": "https://ahrefs.com/blog/ai-overviews-ctr-france/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-11-26T11:04:41"
+  },
+  {
+    "title": "AI Sentiment Analysis for Brands: How to Track and Improve What AI Says About You",
+    "summary": "It can help you spot recurring objections, see what competitors get praised for, and find ways to improve your products and how you explain them. After all, AI visibility isn’t just about whether your brand appears in AI answers. What…",
+    "link": "https://ahrefs.com/blog/ai-sentiment-analysis/",
+    "source": "Ahrefs Blog",
+    "audience": "audience_1",
+    "timestamp": "2026-11-25T08:18:04"
+  },
+  {
+    "title": "Year in Review 2026",
+    "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy and online safety, AgeTech, cross-border data transfers, and evolving regulatory frameworks. From tracking significant legislative updates across the United States to strengthening its presence […]",
+    "link": "https://fpf.org/blog/year-in-review-2026/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-21T17:59:26"
+  },
+  {
+    "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+    "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive safety claims, and harms to minors. Regulatory mechanisms for audits, risk assessments, and design requirements appear in laws across all […]",
+    "link": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-21T13:45:00"
+  },
+  {
+    "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+    "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agents to trace how data moves through their components and memory. They […]",
+    "link": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-18T19:39:51"
+  },
+  {
+    "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+    "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI, and emerging technologies, today released the 2026 version of the annual State of […]",
+    "link": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-18T16:37:38"
+  },
+  {
+    "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
+    "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft law is aimed at harmonizing the EU’s approach to protecting children in digital spaces. Following a […]",
+    "link": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-18T14:52:44"
+  },
+  {
+    "title": "Demonstrating the Business Value of Privacy",
+    "summary": "For many privacy, AI, or data governance teams, competition for resources is acute. FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened a series of discussions with this group to look for themes and patterns and identify […]",
+    "link": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-18T14:14:04"
+  },
+  {
+    "title": "The State of State AI: Legislative Approaches to AI in 2026",
+    "summary": "Special thanks to Tatiana Rice (Senior Director, U.S. Legislation), Laken Rivet (U.S. Legislation Intern), and Michelle Roitgarts (U.S. Legislation Intern) for their contributions to this report, and to Carisma De Anda (Youth Policy Research Contractor) for developing the data visualizations and graphics. AI regulation was impossible to ignore in 2026. From election campaigns to statehouse […]",
+    "link": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-17T14:37:02"
+  },
+  {
+    "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
+    "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been interpreted, tested, and enforced in practice across several jurisdictions in Latin America. Regulators in Latin America are increasingly shifting focus from basic inquiry into whether covered […]",
+    "link": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-15T22:10:12"
+  },
+  {
+    "title": "Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026",
+    "summary": "As the U.S. population ages, federal lawmakers are beginning to explore how policy should respond to the complexities of the modern care economy. While individual legislative proposals often capture headlines, they are better understood as part of an emerging area of bipartisan legislative interest focused on regulating the intersection of health data, consumer technology, and […]",
+    "link": "https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-14T18:17:19"
+  },
+  {
+    "title": "Legislative Restrictions for Chatbots in Mental Health Treatment Contexts",
+    "summary": "This article discusses mental health, self-harm, and suicidal ideation, which may be distressing for some readers. If you or someone you know is struggling, help is available. You can call or text the Suicide & Crisis Lifeline at 988 or visit 988 Lifeline for free, confidential, 24/7 support. The rapid expansion of artificial intelligence (AI) […]",
+    "link": "https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/",
+    "source": "Future of Privacy Forum",
+    "audience": "audience_2",
+    "timestamp": "2026-12-14T18:16:33"
+  },
+  {
+    "title": "AI is giving people an extreme case of future shock",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-24T10:00:00"
+  },
+  {
+    "title": "The problem with crop-based jet fuel",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-23T17:00:00"
+  },
+  {
+    "title": "See the data behind our investigation of deaths at the border",
+    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-23T17:00:00"
+  },
+  {
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-23T17:00:00"
+  },
+  {
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+    "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-23T13:10:00"
+  },
+  {
+    "title": "This astrophysicist’s techniques could reveal the very first stars",
+    "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
+    "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-23T10:00:00"
+  },
+  {
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
+    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-22T13:10:00"
+  },
+  {
+    "title": "AI in science: 5 existential questions, answered",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-22T10:00:00"
+  },
+  {
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+    "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-22T10:00:00"
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Technology Review",
+    "audience": "audience_2",
+    "timestamp": "2026-12-21T19:26:41"
+  }
+]
